@@ -1,23 +1,59 @@
+🛰️ Satellite Pointing Simulator
 Présentation
 
-Simulation géométrique des directions de pointage vers un satellite.
+Simulateur interactif 3D permettant de visualiser les directions de pointage d'antennes vers un satellite en vérifiant la cohérence sur un globe et sur une terre plate.
 
-Objectif
+L'application fonctionne directement dans un navigateur Web, sans installation ni connexion Internet obligatoire.
 
-Comparer les directions de visée sur une Terre sphérique et sur une représentation plane utilisant la projection de Gleason.
+🌍 Objectif
 
-Fonctionnement
+Comparer les directions de visée sur deux modèles géométriques :
 
-Explication des coordonnées GPS, azimuts, élévations et vecteurs tridimensionnels.
+Terre sphérique : représentation tridimensionnelle du globe.
+Terre plate : représentation utilisant la projection azimutale équidistante de Gleason.
 
-Sources
+L'objectif est d'étudier la convergence des directions de pointage à partir de différentes positions géographiques.
 
-Références des observations documentées et des données cartographiques.
+📡 Fonctionnement
 
-Limites scientifiques
+Le simulateur permet :
 
-Distinction entre angles calculés et angles réellement mesurés, ainsi que les hypothèses propres à chaque modèle.
+La saisie des coordonnées GPS des observateurs.
+L'ajout et la suppression de stations.
+La modification des azimuts et élévations.
+Le positionnement d'un satellite géostationnaire au choix.
+La modification du rayon terrestre.
+La visualisation des vecteurs de pointage en 3D.
+L'affichage des formules mathématiques et de leurs variables.
+La comparaison des deux modèles géométriques.
+L'importation et l'exportation des données au format JSON.
+🗺️ Représentation graphique
 
-Technologies
+Quatre modes d'affichage sont disponibles :
 
-HTML, CSS et JavaScript.
+Grille géographique.
+Contours des continents.
+Continents colorés.
+Texture terrestre réaliste.
+📚 Sources
+
+Les données initiales proviennent de captures de calculateurs de pointage et de documents relatifs à la réception du satellite QO-100.
+
+Les sources documentaires pourront être complétées et vérifiées indépendamment.
+
+🔬 Limites scientifiques
+
+Les angles calculés par des logiciels de pointage doivent être distingués des mesures physiques réalisées sur les antennes.
+
+La comparaison dépend des hypothèses géométriques retenues pour chaque modèle.
+
+Le simulateur constitue un outil de visualisation et d'analyse géométrique. Il ne représente pas, à lui seul, une preuve expérimentale indépendante de la forme terrestre.
+
+💻 Technologies
+HTML5
+CSS3
+JavaScript
+Canvas 2D
+🔓 Transparence
+
+Le code source est accessible afin de permettre la vérification des formules mathématiques et des méthodes de calcul.
