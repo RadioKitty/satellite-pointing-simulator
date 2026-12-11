@@ -59,3 +59,6 @@ JavaScript
 Canvas 2D Transparence
 
 Le code source est accessible afin de permettre la vérification des formules mathématiques et des méthodes de calcul.
+
+Lancer le simulateur en ligne:
+https://radiokitty.github.io/satellite-pointing-simulator/
